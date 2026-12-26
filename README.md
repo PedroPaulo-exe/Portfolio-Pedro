@@ -6,8 +6,6 @@ Bem-vindo ao meu espaço de desenvolvimento! Aqui reúno meus projetos, as tecno
 
 Trabalho como estagiário de back-end na **Infraero**, onde desenvolvo e mantenho a API REST em ASP.NET Core de um aplicativo de operações aeroportuárias. Nos meus projetos, uso principalmente Java com Spring Boot.
 
-Também pratico algoritmos em Java no [LeetCode](https://github.com/PedroPaulo-exe/LeetCode).
-
 ## 🛠 Tecnologias e Ferramentas
 
 | Área | O que uso |
@@ -41,9 +39,9 @@ Treino de cálculo mental com ábaco, que lê as contas em voz alta e aceita res
 
 **No ar:** [neurocalc-green.vercel.app](https://neurocalc-green.vercel.app/treino/)
 
-## 🚧 Status
+## 🚧 Portifólio e Contato
 
-O site do portfólio está em construção: [portfolio-pedro-m693.onrender.com](https://portfolio-pedro-m693.onrender.com/)
+O site do portfólio: [portfolio-pedro-m693.onrender.com](https://portfolio-pedro-m693.onrender.com/)
 
 ## 📫 Contato
 
