@@ -39,7 +39,7 @@ Treino de cálculo mental com ábaco, que lê as contas em voz alta e aceita res
 
 **No ar:** [neurocalc-green.vercel.app](https://neurocalc-green.vercel.app/treino/)
 
-## 🚧 Portifólio e Contato
+## Portifólio e Contato
 
 O site do portfólio: [portfolio-pedro-m693.onrender.com](https://portfolio-pedro-m693.onrender.com/)
 
