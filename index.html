@@ -2,14 +2,186 @@
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Portfólio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pedro Paulo, desenvolvedor back-end Java e .NET</title>
+  <meta name="claude:search" content="Portfólio de Pedro Paulo, desenvolvedor back-end em Java e .NET, de Brasília. Janelas no estilo de uma IDE Java, com projetos que abrem em detalhe, tecnologias, experiência, menu de comandos, tema claro e escuro, português e inglês.">
+  <meta name="description" content="Portfólio de Pedro Paulo: APIs em Java com Spring Boot e em C# com ASP.NET Core. Projetos, código aberto e experiência na Infraero.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Pedro Paulo, desenvolvedor back-end Java e .NET">
+  <meta property="og:description" content="APIs em Java com Spring Boot e em C# com ASP.NET Core. Veja os projetos e o código.">
+  <meta property="og:url" content="https://pedropaulo-exe.github.io/Portfolio-Pedro/">
+  <meta property="og:image" content="https://pedropaulo-exe.github.io/Portfolio-Pedro/img/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/jetbrains-mono.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/style.css">
+  <script>
+    try { const t = localStorage.getItem('tema'); if (t) document.documentElement.dataset.theme = t; } catch {}
+  </script>
 </head>
 <body>
-  <h1>Portfólio</h1>
-  <p>Em construção.</p>
+  <a class="pular" href="#conteudo" data-i="pular">Pular para o conteúdo</a>
 
+  <header class="menu">
+    <nav aria-label="Menu">
+      <a href="#inicio" data-i="inicio">Início</a>
+      <a href="#projetos" data-i="projetos">Projetos</a>
+      <a href="#stack">Stack</a>
+      <a href="#sobre" data-i="sobre">Sobre</a>
+      <a href="#contato" data-i="contato">Contato</a>
+    </nav>
+    <button type="button" id="idioma" aria-label="Switch to English">EN</button>
+    <button type="button" id="tema" aria-label="Trocar entre tema claro e escuro">
+      <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"/></svg>
+    </button>
+  </header>
+
+  <main id="conteudo">
+    <section class="inicio" id="inicio">
+      <div class="janela">
+        <div class="aba"><span>Pedro.java</span></div>
+        <div class="corpo">
+          <h1>Pedro Paulo</h1>
+          <p class="cargo" data-i="cargo">Desenvolvedor back-end Java e .NET</p>
+          <p data-i="intro">Trabalho na Infraero, na API de um aplicativo de operações aeroportuárias, e curso Ciência da Computação na UDF. Nos meus projetos uso Java e Spring Boot.</p>
+          <div class="acoes">
+            <a class="botao cheio" href="#projetos" data-i="verProjetos">Ver projetos</a>
+            <a class="botao" href="https://github.com/PedroPaulo-exe">GitHub</a>
+            <a class="botao" href="https://www.linkedin.com/in/pedro-paulo-/">LinkedIn</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="janela codigo">
+        <div class="aba"><span>PortfolioController.java</span></div>
+        <pre tabindex="0" aria-label="PortfolioController.java"><code><i><b class="a">@RestController</b></i>
+<i><b class="k">public class</b> <b class="t">PortfolioController</b> {</i>
+<i></i>
+<i>  <b class="a">@GetMapping</b>(<b class="s">"/pedro"</b>)</i>
+<i>  <b class="k">public</b> <b class="t">Dev</b> pedro() {</i>
+<i>    <b class="k">return new</b> <b class="t">Dev</b>(</i>
+<i>      <b class="s">"Pedro Paulo"</b>,</i>
+<i>      <b class="s">"Brasília, DF"</b>,</i>
+<i>      <b class="t">List</b>.of(<b class="s">"Java"</b>, <b class="s">"Spring"</b>, <b class="s">"C#"</b>)</i>
+<i>    );</i>
+<i>  }</i>
+<i>}</i></code></pre>
+        <div class="terminal">
+          <button type="button" class="botao" id="executar" aria-expanded="false" aria-controls="resposta">GET /pedro</button>
+          <pre id="resposta" hidden tabindex="0"></pre>
+        </div>
+      </div>
+    </section>
+
+    <section class="janela" id="projetos">
+      <div class="aba"><span>projetos/</span></div>
+      <div class="corpo">
+        <h2 data-i="projetos">Projetos</h2>
+        <p class="sub" data-i="projetosSub">Clique em um projeto para ver as telas e as decisões técnicas.</p>
+        <div class="cartoes" id="cartoes"></div>
+      </div>
+    </section>
+
+    <section class="janela" id="triagem">
+      <div class="aba"><span>IAService.java</span></div>
+      <div class="corpo duas">
+        <div>
+          <h2 data-i="triagemTitulo">Teste a triagem do AI HelpDesk</h2>
+          <p data-i="triagemTexto">Quando o Gemini não responde, o sistema classifica o chamado por palavras-chave. São as mesmas regras do projeto, aqui rodando no seu navegador.</p>
+        </div>
+        <div>
+          <label for="chamado" data-i="chamado">O que aconteceu?</label>
+          <textarea id="chamado" rows="3" maxlength="300" autocomplete="off">Servidor de arquivos fora do ar, ninguém do financeiro consegue trabalhar</textarea>
+          <div class="exemplos">
+            <button type="button" data-texto="Servidor de arquivos fora do ar, ninguém do financeiro consegue trabalhar" data-i="ex1">Servidor caiu</button>
+            <button type="button" data-texto="A impressora do 2º andar está atolando papel" data-i="ex2">Impressora</button>
+            <button type="button" data-texto="Instalar uma fonte nova no Word" data-i="ex3">Fonte no Word</button>
+          </div>
+          <div class="resultado" id="resultado" aria-live="polite">
+            <strong id="prioridade"></strong>
+            <p id="justificativa" lang="pt-BR"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="janela" id="stack">
+      <div class="aba"><span>pom.xml</span></div>
+      <div class="corpo">
+        <h2>Stack</h2>
+        <div class="grupos" id="grupos"></div>
+      </div>
+    </section>
+
+    <section class="janela" id="sobre">
+      <div class="aba"><span>git log</span></div>
+      <div class="corpo">
+        <h2 data-i="sobre">Sobre</h2>
+        <ol class="linha">
+          <li>
+            <p class="data" data-i="infraData">Dez 2025 até hoje</p>
+            <h3>Infraero</h3>
+            <p class="papel" data-i="infraPapel">Desenvolvedor back-end, estágio, em Brasília</p>
+            <p data-i="infra1">Desenvolvo e mantenho a API REST em ASP.NET Core que atende um aplicativo móvel de operações aeroportuárias.</p>
+            <ul>
+              <li data-i="infra2">Formulários dinâmicos e versionados para checklists e inspeções, com envio, assinatura e estatísticas</li>
+              <li data-i="infra3">Autenticação com JWT e controle de acesso por perfil e unidade operacional</li>
+              <li data-i="infra4">PostgreSQL com Entity Framework Core, logs de auditoria, métricas e documentação em OpenAPI</li>
+              <li data-i="infra5">Trabalho no aplicativo em Flutter e apoio pontual em serviços Java</li>
+            </ul>
+          </li>
+          <li>
+            <p class="data" data-i="udfData">Jan 2025 até dez 2028 (previsão)</p>
+            <h3 data-i="udf">Ciência da Computação</h3>
+            <p class="papel">UDF Centro Universitário</p>
+            <p><span data-i="leet">Também pratico algoritmos em Java no</span> <a href="https://github.com/PedroPaulo-exe/LeetCode">LeetCode</a>.</p>
+          </li>
+        </ol>
+
+        <h3 class="separa" data-i="certs">Certificados da Alura</h3>
+        <ul class="certs">
+          <li><span data-i="c1">Java: persistência de dados e consultas com Spring Data JPA</span> <time datetime="2026-11">11/2026</time></li>
+          <li><span data-i="c2">Java: lambdas, streams e Spring Framework</span> <time datetime="2026-09">09/2026</time></li>
+          <li><span data-i="c3">C#: aplicando a orientação a objetos</span> <time datetime="2026-01">01/2026</time></li>
+          <li><span>PostgreSQL</span> <time datetime="2025-04">04/2025</time></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="janela" id="contato">
+      <div class="aba"><span>contato.json</span></div>
+      <div class="corpo duas">
+        <div>
+          <h2 data-i="contatoTitulo">Vamos conversar</h2>
+          <p data-i="contatoTexto">O melhor caminho é uma mensagem no LinkedIn.</p>
+          <div class="acoes">
+            <a class="botao cheio" href="https://www.linkedin.com/in/pedro-paulo-/" data-i="escrever">Escrever no LinkedIn</a>
+            <a class="botao" href="https://github.com/PedroPaulo-exe">GitHub</a>
+          </div>
+        </div>
+        <pre class="json" tabindex="0" aria-label="contato.json">{
+  <b class="k">"linkedin"</b>: <b class="s">"in/pedro-paulo-"</b>,
+  <b class="k">"github"</b>: <b class="s">"PedroPaulo-exe"</b>,
+  <b class="k">"local"</b>: <b class="s">"Brasília, DF"</b>
+}</pre>
+      </div>
+    </section>
+  </main>
+
+  <button type="button" class="atalho" id="abrirComandos"><span data-i="comandos">Comandos</span> <kbd>Ctrl K</kbd></button>
+
+  <dialog id="projeto" aria-labelledby="projetoNome">
+    <div class="aba"><span id="projetoArquivo"></span><button type="button" class="fechar" data-i="fechar">Fechar</button></div>
+    <div class="corpo" id="projetoCorpo"></div>
+  </dialog>
+
+  <dialog id="comandos" aria-label="Comandos">
+    <input type="text" id="buscaComando" role="combobox" aria-expanded="true" aria-controls="listaComandos" aria-label="Buscar comando" autocomplete="off">
+    <ul id="listaComandos" role="listbox" aria-label="Comandos"></ul>
+  </dialog>
+
+  <script src="js/conteudo.js"></script>
+  <script src="js/triagem.js"></script>
   <script src="js/main.js"></script>
 </body>
 </html>
