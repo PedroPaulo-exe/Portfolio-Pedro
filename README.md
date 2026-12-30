@@ -1,47 +1,36 @@
-# Portfólio - Pedro
+# Portfólio de Pedro Paulo
 
-Bem-vindo ao meu espaço de desenvolvimento! Aqui reúno meus projetos, as tecnologias que uso e um pouco da minha trajetória como desenvolvedor back-end e estudante de Ciência da Computação na **UDF**, em Brasília.
+[![Abrir o site do meu portfólio](img/og.png)](https://pedropaulo-exe.github.io/Portfolio-Pedro/)
 
-## 🚀 Sobre Mim
+### 👉 [Acesse o site: pedropaulo-exe.github.io/Portfolio-Pedro](https://pedropaulo-exe.github.io/Portfolio-Pedro/)
 
-Trabalho como estagiário de back-end na **Infraero**, onde desenvolvo e mantenho a API REST em ASP.NET Core de um aplicativo de operações aeroportuárias. Nos meus projetos, uso principalmente Java com Spring Boot.
+## 🚀 Sobre mim
 
-## 🛠 Tecnologias e Ferramentas
+Sou desenvolvedor back-end em Brasília e crio APIs em Java, com Spring Boot, e em C#, com ASP.NET Core. Estudo Ciência da Computação na **UDF**.
+
+## 📂 Projetos
+
+| Projeto | O que faz | Feito com | Links |
+|---|---|---|---|
+| **AI HelpDesk** | Chamados de TI com prioridade sugerida por IA | Java, Spring Boot, Spring AI, PostgreSQL | [Site](https://ai-helpdesk-3yiv.onrender.com) e [código](https://github.com/PedroPaulo-exe/Ai-HelpDesk) |
+| **Consulta FIPE** | Preço de carros, motos e caminhões | Java, Spring Boot, TypeScript | [Código](https://github.com/PedroPaulo-exe/FipeApi-Project) |
+| **NeuroCalc** | Treino de cálculo mental com ábaco e voz | TypeScript | [Site](https://neurocalc-green.vercel.app/treino/) e [código](https://github.com/PedroPaulo-exe/NeuroCalc) |
+
+O AI HelpDesk pode levar até 3 minutos para abrir na primeira visita.
+
+## 🛠 Tecnologias
 
 | Área | O que uso |
 |---|---|
-| **Back-end** | Java, Spring Boot, Spring Data JPA, Spring AI, C#, ASP.NET Core, Entity Framework Core |
-| **Front-end e mobile** | TypeScript, JavaScript, HTML, CSS, React, Angular, Flutter |
+| **Linguagens** | Java, C#, TypeScript, JavaScript, Dart, SQL |
+| **Back-end** | Spring Boot, Spring Data JPA, Spring AI, ASP.NET Core, Entity Framework Core |
+| **Front-end e mobile** | React, Angular, Flutter, HTML, CSS |
 | **Bancos de dados** | PostgreSQL, H2, MongoDB |
 | **Ferramentas** | Docker, Maven, JUnit, Git |
 
-## 📂 Projetos em Destaque
+## 🌐 Sobre este site
 
-### [AI HelpDesk](https://github.com/PedroPaulo-exe/Ai-HelpDesk)
-
-Sistema de chamados de TI em que o Gemini lê o relato e sugere a prioridade. Se a IA falhar, regras de palavra-chave assumem a classificação.
-
-**Feito com:** Java, Spring Boot, Spring AI, PostgreSQL e Docker
-
-**No ar:** [ai-helpdesk-3yiv.onrender.com](https://ai-helpdesk-3yiv.onrender.com) (a primeira visita pode levar até 3 minutos para carregar)
-
-### [Consulta FIPE](https://github.com/PedroPaulo-exe/FipeApi-Project)
-
-Consulta de preços de carros, motos e caminhões na Tabela FIPE, pelo terminal ou pelo site.
-
-**Feito com:** Java, Spring Boot, Jackson, TypeScript e Docker
-
-### [NeuroCalc](https://github.com/PedroPaulo-exe/NeuroCalc)
-
-Treino de cálculo mental com ábaco, que lê as contas em voz alta e aceita respostas faladas.
-
-**Feito com:** TypeScript
-
-**No ar:** [neurocalc-green.vercel.app](https://neurocalc-green.vercel.app/treino/)
-
-## Portifólio e Contato
-
-O site do portfólio: [portfolio-pedro-m693.onrender.com](https://portfolio-pedro-m693.onrender.com/)
+Site estático em HTML, CSS e JavaScript puro, sem framework e sem build, publicado no GitHub Pages. Para rodar no seu computador, basta abrir o `index.html` no navegador.
 
 ## 📫 Contato
 
