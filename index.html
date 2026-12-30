@@ -3,185 +3,154 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Pedro Paulo, desenvolvedor back-end Java e .NET</title>
-  <meta name="claude:search" content="Portfólio de Pedro Paulo, desenvolvedor back-end em Java e .NET, de Brasília. Janelas no estilo de uma IDE Java, com projetos que abrem em detalhe, tecnologias, experiência, menu de comandos, tema claro e escuro, português e inglês.">
-  <meta name="description" content="Portfólio de Pedro Paulo: APIs em Java com Spring Boot e em C# com ASP.NET Core. Projetos, código aberto e experiência na Infraero.">
+  <title>Pedro Paulo, desenvolvedor back-end</title>
+  <meta name="claude:search" content="Portfólio de Pedro Paulo, desenvolvedor back-end. Visual escuro com luz suave, molduras de vidro, menu em pílula e cartões grandes que se transformam na página de cada projeto.">
+  <meta name="description" content="Projetos em Java, C#, TypeScript, JavaScript, Dart e SQL.">
+  <meta name="theme-color" content="#101011">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Pedro Paulo, desenvolvedor back-end Java e .NET">
-  <meta property="og:description" content="APIs em Java com Spring Boot e em C# com ASP.NET Core. Veja os projetos e o código.">
+  <meta property="og:title" content="Pedro Paulo, desenvolvedor back-end">
+  <meta property="og:description" content="Projetos em Java, C#, TypeScript, JavaScript, Dart e SQL.">
   <meta property="og:url" content="https://pedropaulo-exe.github.io/Portfolio-Pedro/">
   <meta property="og:image" content="https://pedropaulo-exe.github.io/Portfolio-Pedro/img/og.png">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
-  <link rel="preload" href="fonts/jetbrains-mono.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/mona-sans.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/style.css">
-  <script>
-    try { const t = localStorage.getItem('tema'); if (t) document.documentElement.dataset.theme = t; } catch {}
-  </script>
 </head>
 <body>
-  <a class="pular" href="#conteudo" data-i="pular">Pular para o conteúdo</a>
-
-  <header class="menu">
-    <nav aria-label="Menu">
-      <a href="#inicio" data-i="inicio">Início</a>
-      <a href="#projetos" data-i="projetos">Projetos</a>
-      <a href="#stack">Stack</a>
-      <a href="#sobre" data-i="sobre">Sobre</a>
-      <a href="#contato" data-i="contato">Contato</a>
-    </nav>
-    <button type="button" id="idioma" aria-label="Switch to English">EN</button>
-    <button type="button" id="tema" aria-label="Trocar entre tema claro e escuro">
-      <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"/></svg>
-    </button>
+  <header class="topo">
+    <a class="marca" href="#inicio">Pedro Paulo<span>Desenvolvedor back-end</span></a>
+    <nav aria-label="Principal"><a href="#projetos">Projetos</a><a href="#stack">Stack</a><a href="#sobre">Sobre</a><a href="#contato">Contato</a></nav>
+    <p><a href="https://www.linkedin.com/in/pedro-paulo-/">LinkedIn <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M3 13 13 3M5 3h8v8" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></a> <a href="https://github.com/PedroPaulo-exe">GitHub <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M3 13 13 3M5 3h8v8" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></a></p>
   </header>
 
-  <main id="conteudo">
-    <section class="inicio" id="inicio">
-      <div class="janela">
-        <div class="aba"><span>Pedro.java</span></div>
-        <div class="corpo">
-          <h1>Pedro Paulo</h1>
-          <p class="cargo" data-i="cargo">Desenvolvedor back-end Java e .NET</p>
-          <p data-i="intro">Trabalho na Infraero, na API de um aplicativo de operações aeroportuárias, e curso Ciência da Computação na UDF. Nos meus projetos uso Java e Spring Boot.</p>
-          <div class="acoes">
-            <a class="botao cheio" href="#projetos" data-i="verProjetos">Ver projetos</a>
-            <a class="botao" href="https://github.com/PedroPaulo-exe">GitHub</a>
-            <a class="botao" href="https://www.linkedin.com/in/pedro-paulo-/">LinkedIn</a>
-          </div>
-        </div>
-      </div>
+  <main>
+    <div id="inicio">
+      <section class="abertura">
+        <ul class="barra" aria-label="Linguagens"><li>Java</li><li>C#</li><li>TypeScript</li><li>JavaScript</li><li>Dart</li><li>SQL</li></ul>
+        <h1>Pedro Paulo, desenvolvedor <em>back-end.</em></h1>
+        <p class="onde">Back-end na Infraero.<span>Ciência da Computação na UDF.</span></p>
+        <a class="descer" href="#projetos" aria-label="Ir para os projetos"><svg viewBox="0 0 24 32" width="26" height="36" aria-hidden="true"><path d="M12 2v27m-9-9 9 9 9-9" fill="none" stroke="currentColor" stroke-width="2"/></svg></a>
+      </section>
 
-      <div class="janela codigo">
-        <div class="aba"><span>PortfolioController.java</span></div>
-        <pre tabindex="0" aria-label="PortfolioController.java"><code><i><b class="a">@RestController</b></i>
-<i><b class="k">public class</b> <b class="t">PortfolioController</b> {</i>
-<i></i>
-<i>  <b class="a">@GetMapping</b>(<b class="s">"/pedro"</b>)</i>
-<i>  <b class="k">public</b> <b class="t">Dev</b> pedro() {</i>
-<i>    <b class="k">return new</b> <b class="t">Dev</b>(</i>
-<i>      <b class="s">"Pedro Paulo"</b>,</i>
-<i>      <b class="s">"Brasília, DF"</b>,</i>
-<i>      <b class="t">List</b>.of(<b class="s">"Java"</b>, <b class="s">"Spring"</b>, <b class="s">"C#"</b>)</i>
-<i>    );</i>
-<i>  }</i>
-<i>}</i></code></pre>
-        <div class="terminal">
-          <button type="button" class="botao" id="executar" aria-expanded="false" aria-controls="resposta">GET /pedro</button>
-          <pre id="resposta" hidden tabindex="0"></pre>
-        </div>
-      </div>
-    </section>
-
-    <section class="janela" id="projetos">
-      <div class="aba"><span>projetos/</span></div>
-      <div class="corpo">
-        <h2 data-i="projetos">Projetos</h2>
-        <p class="sub" data-i="projetosSub">Clique em um projeto para ver as telas e as decisões técnicas.</p>
-        <div class="cartoes" id="cartoes"></div>
-      </div>
-    </section>
-
-    <section class="janela" id="triagem">
-      <div class="aba"><span>IAService.java</span></div>
-      <div class="corpo duas">
-        <div>
-          <h2 data-i="triagemTitulo">Teste a triagem do AI HelpDesk</h2>
-          <p data-i="triagemTexto">Quando o Gemini não responde, o sistema classifica o chamado por palavras-chave. São as mesmas regras do projeto, aqui rodando no seu navegador.</p>
-        </div>
-        <div>
-          <label for="chamado" data-i="chamado">O que aconteceu?</label>
-          <textarea id="chamado" rows="3" maxlength="300" autocomplete="off">Servidor de arquivos fora do ar, ninguém do financeiro consegue trabalhar</textarea>
-          <div class="exemplos">
-            <button type="button" data-texto="Servidor de arquivos fora do ar, ninguém do financeiro consegue trabalhar" data-i="ex1">Servidor caiu</button>
-            <button type="button" data-texto="A impressora do 2º andar está atolando papel" data-i="ex2">Impressora</button>
-            <button type="button" data-texto="Instalar uma fonte nova no Word" data-i="ex3">Fonte no Word</button>
-          </div>
-          <div class="resultado" id="resultado" aria-live="polite">
-            <strong id="prioridade"></strong>
-            <p id="justificativa" lang="pt-BR"></p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="janela" id="stack">
-      <div class="aba"><span>pom.xml</span></div>
-      <div class="corpo">
-        <h2>Stack</h2>
-        <div class="grupos" id="grupos"></div>
-      </div>
-    </section>
-
-    <section class="janela" id="sobre">
-      <div class="aba"><span>git log</span></div>
-      <div class="corpo">
-        <h2 data-i="sobre">Sobre</h2>
-        <ol class="linha">
-          <li>
-            <p class="data" data-i="infraData">Dez 2025 até hoje</p>
-            <h3>Infraero</h3>
-            <p class="papel" data-i="infraPapel">Desenvolvedor back-end, estágio, em Brasília</p>
-            <p data-i="infra1">Desenvolvo e mantenho a API REST em ASP.NET Core que atende um aplicativo móvel de operações aeroportuárias.</p>
-            <ul>
-              <li data-i="infra2">Formulários dinâmicos e versionados para checklists e inspeções, com envio, assinatura e estatísticas</li>
-              <li data-i="infra3">Autenticação com JWT e controle de acesso por perfil e unidade operacional</li>
-              <li data-i="infra4">PostgreSQL com Entity Framework Core, logs de auditoria, métricas e documentação em OpenAPI</li>
-              <li data-i="infra5">Trabalho no aplicativo em Flutter e apoio pontual em serviços Java</li>
-            </ul>
-          </li>
-          <li>
-            <p class="data" data-i="udfData">Jan 2025 até dez 2028 (previsão)</p>
-            <h3 data-i="udf">Ciência da Computação</h3>
-            <p class="papel">UDF Centro Universitário</p>
-            <p><span data-i="leet">Também pratico algoritmos em Java no</span> <a href="https://github.com/PedroPaulo-exe/LeetCode">LeetCode</a>.</p>
-          </li>
-        </ol>
-
-        <h3 class="separa" data-i="certs">Certificados da Alura</h3>
-        <ul class="certs">
-          <li><span data-i="c1">Java: persistência de dados e consultas com Spring Data JPA</span> <time datetime="2026-11">11/2026</time></li>
-          <li><span data-i="c2">Java: lambdas, streams e Spring Framework</span> <time datetime="2026-09">09/2026</time></li>
-          <li><span data-i="c3">C#: aplicando a orientação a objetos</span> <time datetime="2026-01">01/2026</time></li>
-          <li><span>PostgreSQL</span> <time datetime="2025-04">04/2025</time></li>
+      <section id="projetos" aria-label="Projetos">
+        <ul class="cartoes">
+          <li><a class="cartao" href="#helpdesk" data-projeto="helpdesk">
+            <span class="cabeca"><span class="nome">AI HelpDesk</span><svg class="seta" viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span class="frase"><b>Java e Spring Boot</b> Chamados de TI com prioridade sugerida por IA.</span></span>
+            <img src="img/helpdesk-painel.webp" width="1200" height="750" alt="">
+          </a></li>
+          <li><a class="cartao" href="#fipe" data-projeto="fipe">
+            <span class="cabeca"><span class="nome">Consulta FIPE</span><svg class="seta" viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span class="frase"><b>Java e TypeScript</b> Preço de carros, motos e caminhões.</span></span>
+            <img src="img/fipe-carro.webp" width="1200" height="750" alt="">
+          </a></li>
+          <li><a class="cartao" href="#neurocalc" data-projeto="neurocalc">
+            <span class="cabeca"><span class="nome">NeuroCalc</span><svg class="seta" viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span class="frase"><b>TypeScript</b> Treino de cálculo mental com ábaco e voz.</span></span>
+            <img src="img/neurocalc-treino.webp" width="1200" height="750" alt="">
+          </a></li>
         </ul>
-      </div>
-    </section>
+      </section>
 
-    <section class="janela" id="contato">
-      <div class="aba"><span>contato.json</span></div>
-      <div class="corpo duas">
-        <div>
-          <h2 data-i="contatoTitulo">Vamos conversar</h2>
-          <p data-i="contatoTexto">O melhor caminho é uma mensagem no LinkedIn.</p>
-          <div class="acoes">
-            <a class="botao cheio" href="https://www.linkedin.com/in/pedro-paulo-/" data-i="escrever">Escrever no LinkedIn</a>
-            <a class="botao" href="https://github.com/PedroPaulo-exe">GitHub</a>
+      <section class="painel" id="stack">
+        <h2>Stack</h2>
+        <div class="grupos">
+          <div><h3>Linguagens</h3><ul class="fichas"><li><img src="img/icones/java.svg" width="20" height="20" alt="">Java</li><li><img src="img/icones/csharp.svg" width="20" height="20" alt="">C#</li><li><img src="img/icones/typescript.svg" width="20" height="20" alt="">TypeScript</li><li><img src="img/icones/javascript.svg" width="20" height="20" alt="">JavaScript</li><li><img src="img/icones/dart.svg" width="20" height="20" alt="">Dart</li><li>SQL</li><li><img src="img/icones/c.svg" width="20" height="20" alt="">C</li><li><img src="img/icones/cplusplus.svg" width="20" height="20" alt="">C++</li></ul></div>
+          <div><h3>Back-end</h3><ul class="fichas"><li><img src="img/icones/spring.svg" width="20" height="20" alt="">Spring Boot</li><li><img src="img/icones/spring.svg" width="20" height="20" alt="">Spring Data JPA</li><li><img src="img/icones/hibernate.svg" width="20" height="20" alt="">Hibernate</li><li><img src="img/icones/dotnetcore.svg" width="20" height="20" alt="">ASP.NET Core</li><li><img src="img/icones/dotnetcore.svg" width="20" height="20" alt="">Entity Framework Core</li><li><img src="img/icones/nodejs.svg" width="20" height="20" alt="">Node.js</li><li>JWT</li><li>OpenAPI</li></ul></div>
+          <div><h3>Front-end e mobile</h3><ul class="fichas"><li><img src="img/icones/react.svg" width="20" height="20" alt="">React</li><li><img src="img/icones/angular.svg" width="20" height="20" alt="">Angular</li><li><img src="img/icones/flutter.svg" width="20" height="20" alt="">Flutter</li><li><img src="img/icones/html5.svg" width="20" height="20" alt="">HTML</li><li><img src="img/icones/css3.svg" width="20" height="20" alt="">CSS</li></ul></div>
+          <div><h3>Bancos de dados</h3><ul class="fichas"><li><img src="img/icones/postgresql.svg" width="20" height="20" alt="">PostgreSQL</li><li>H2</li><li><img src="img/icones/mongodb.svg" width="20" height="20" alt="">MongoDB</li></ul></div>
+          <div><h3>Testes e ferramentas</h3><ul class="fichas"><li><img src="img/icones/junit.svg" width="20" height="20" alt="">JUnit</li><li><img src="img/icones/docker.svg" width="20" height="20" alt="">Docker</li><li><img src="img/icones/maven.svg" width="20" height="20" alt="">Maven</li><li><img src="img/icones/git.svg" width="20" height="20" alt="">Git</li></ul></div>
+          <div><h3>Inteligência artificial</h3><ul class="fichas"><li><img src="img/icones/spring.svg" width="20" height="20" alt="">Spring AI</li><li>API do Gemini</li></ul></div>
+        </div>
+      </section>
+
+      <section class="painel" id="sobre">
+        <h2>Sobre</h2>
+        <p class="texto">Sou desenvolvedor back-end em Brasília. No trabalho, faço APIs REST em C#. Nos meus projetos, uso Java com Spring Boot.</p>
+        <div class="blocos">
+          <div>
+            <h3>Experiência</h3>
+            <p class="grande">Infraero</p>
+            <p>Desenvolvedor back-end</p>
+            <p class="suave">Dez 2025 até hoje, estágio</p>
+            <div class="esteira"><ul aria-label="Tecnologias"><li><img src="img/icones/pb/csharp.svg" width="26" height="26" alt="">C#</li><li><img src="img/icones/pb/dotnetcore.svg" width="26" height="26" alt="">ASP.NET Core</li><li><img src="img/icones/pb/postgresql.svg" width="26" height="26" alt="">PostgreSQL</li><li><img src="img/icones/pb/flutter.svg" width="26" height="26" alt="">Flutter</li><li><img src="img/icones/pb/java.svg" width="26" height="26" alt="">Java</li></ul><ul aria-hidden="true"><li><img src="img/icones/pb/csharp.svg" width="26" height="26" alt="">C#</li><li><img src="img/icones/pb/dotnetcore.svg" width="26" height="26" alt="">ASP.NET Core</li><li><img src="img/icones/pb/postgresql.svg" width="26" height="26" alt="">PostgreSQL</li><li><img src="img/icones/pb/flutter.svg" width="26" height="26" alt="">Flutter</li><li><img src="img/icones/pb/java.svg" width="26" height="26" alt="">Java</li></ul></div>
+          </div>
+          <div>
+            <h3>Formação</h3>
+            <p class="grande">Ciência da Computação</p>
+            <p>UDF Centro Universitário</p>
+            <p class="suave">2025 a 2028 (previsão)</p>
           </div>
         </div>
-        <pre class="json" tabindex="0" aria-label="contato.json">{
-  <b class="k">"linkedin"</b>: <b class="s">"in/pedro-paulo-"</b>,
-  <b class="k">"github"</b>: <b class="s">"PedroPaulo-exe"</b>,
-  <b class="k">"local"</b>: <b class="s">"Brasília, DF"</b>
-}</pre>
+        <h3>Certificados da Alura</h3>
+        <ul class="certificados"><li>Java: persistência de dados e consultas com Spring Data JPA<span>nov 2026</span></li><li>Java: lambdas, streams e Spring Framework<span>set 2026</span></li><li>C#: aplicando a orientação a objetos<span>jan 2026</span></li><li>PostgreSQL<span>abr 2025</span></li></ul>
+      </section>
+
+      <section class="painel contato" id="contato">
+        <h2>Vamos <em>conversar.</em></h2>
+        <p class="texto">O melhor caminho é uma mensagem no LinkedIn. O código dos meus projetos está no GitHub.</p>
+        <p class="links"><a href="https://www.linkedin.com/in/pedro-paulo-/">Escrever no LinkedIn</a><a href="https://github.com/PedroPaulo-exe">Ver o GitHub</a></p>
+      </section>
+    </div>
+
+    <article class="projeto" id="projeto-helpdesk" hidden>
+      <a class="voltar" href="#projetos">Voltar aos projetos</a>
+      <h2 class="nome" tabindex="-1">AI HelpDesk</h2>
+      <div class="resumo">
+        <p>Sistema de chamados de TI em que a IA lê o relato e sugere a prioridade. Se a IA falhar, regras de palavra-chave assumem a classificação. A primeira visita pode levar até 3 minutos para carregar.</p>
+        <p class="feito">Java, Spring Boot, Spring AI, PostgreSQL</p>
+        <p class="links">
+            <a href="https://ai-helpdesk-3yiv.onrender.com">Abrir o site</a>
+            <a href="https://github.com/PedroPaulo-exe/Ai-HelpDesk">Ver o código</a>
+        </p>
       </div>
-    </section>
+      <div class="telas">
+        <img src="img/helpdesk-painel.webp" width="1200" height="750" alt="Painel do AI HelpDesk com gráficos e fila de atendimento" loading="lazy">
+        <img src="img/helpdesk-chamados.webp" width="1200" height="750" alt="Lista de chamados do AI HelpDesk com filtros" loading="lazy">
+      </div>
+      <dl class="decisoes"><div><dt>E se a IA cair?</dt><dd>Sem chave, com erro ou depois de 60 segundos, o serviço classifica por palavras-chave. A resposta informa se veio do Gemini ou das regras.</dd></div><div><dt>E se alguém tentar enganar a IA?</dt><dd>O prompt manda tratar o texto do chamado só como dado e ignorar instruções escritas nele.</dd></div><div><dt>O que ainda falta?</dt><dd>Login. As senhas já são salvas com BCrypt, mas os perfis ainda não controlam o acesso.</dd></div></dl>
+      <a class="proximo" href="#fipe">Próximo projeto: Consulta FIPE</a>
+    </article>
+    <article class="projeto" id="projeto-fipe" hidden>
+      <a class="voltar" href="#projetos">Voltar aos projetos</a>
+      <h2 class="nome" tabindex="-1">Consulta FIPE</h2>
+      <div class="resumo">
+        <p>Preço de carros, motos e caminhões na Tabela FIPE. Começou como programa de terminal e virou API com site.</p>
+        <p class="feito">Java, Spring Boot, TypeScript</p>
+        <p class="links">
+            <a href="https://github.com/PedroPaulo-exe/FipeApi-Project">Ver o código</a>
+        </p>
+      </div>
+      <div class="telas">
+        <img src="img/fipe-carro.webp" width="1200" height="750" alt="Consulta FIPE com um carro em 3D" loading="lazy">
+        <img src="img/fipe-caminhao.webp" width="1200" height="750" alt="Consulta FIPE com um caminhão em 3D" loading="lazy">
+      </div>
+      <dl class="decisoes"><div><dt>O que o back-end faz?</dt><dd>Valida tipo e códigos antes de chamar a API pública da FIPE, define tempo limite e devolve erros claros quando ela falha.</dd></div><div><dt>Dá para usar sem o site?</dt><dd>Sim. O modo de terminal lista os preços de todos os anos de um modelo de uma vez.</dd></div></dl>
+      <a class="proximo" href="#neurocalc">Próximo projeto: NeuroCalc</a>
+    </article>
+    <article class="projeto" id="projeto-neurocalc" hidden>
+      <a class="voltar" href="#projetos">Voltar aos projetos</a>
+      <h2 class="nome" tabindex="-1">NeuroCalc</h2>
+      <div class="resumo">
+        <p>Treino de cálculo mental com ábaco. O site lê a conta em voz alta e entende a resposta falada.</p>
+        <p class="feito">TypeScript</p>
+        <p class="links">
+            <a href="https://neurocalc-green.vercel.app/treino/">Abrir o site</a>
+            <a href="https://github.com/PedroPaulo-exe/NeuroCalc">Ver o código</a>
+        </p>
+      </div>
+      <div class="telas">
+        <img src="img/neurocalc-treino.webp" width="1200" height="750" alt="Treino do NeuroCalc com uma conta e um ábaco" loading="lazy">
+        <img src="img/neurocalc-aprender.webp" width="1200" height="750" alt="Aula de ábaco do NeuroCalc" loading="lazy">
+        <img src="img/neurocalc-sessao.webp" width="1200" height="750" alt="Início de uma sessão de 10 questões do NeuroCalc" loading="lazy">
+      </div>
+      <dl class="decisoes"><div><dt>Como funciona a voz?</dt><dd>O navegador reconhece a fala, e o código converte números ditos por extenso, como “cinquenta e sete”. Funciona melhor no Chrome e no Edge.</dd></div><div><dt>Precisa de cadastro?</dt><dd>Não. Progresso, recordes e histórico ficam salvos no próprio navegador.</dd></div></dl>
+      <a class="proximo" href="#helpdesk">Próximo projeto: AI HelpDesk</a>
+    </article>
   </main>
 
-  <button type="button" class="atalho" id="abrirComandos"><span data-i="comandos">Comandos</span> <kbd>Ctrl K</kbd></button>
-
-  <dialog id="projeto" aria-labelledby="projetoNome">
-    <div class="aba"><span id="projetoArquivo"></span><button type="button" class="fechar" data-i="fechar">Fechar</button></div>
-    <div class="corpo" id="projetoCorpo"></div>
-  </dialog>
-
-  <dialog id="comandos" aria-label="Comandos">
-    <input type="text" id="buscaComando" role="combobox" aria-expanded="true" aria-controls="listaComandos" aria-label="Buscar comando" autocomplete="off">
-    <ul id="listaComandos" role="listbox" aria-label="Comandos"></ul>
-  </dialog>
-
-  <script src="js/conteudo.js"></script>
-  <script src="js/triagem.js"></script>
+  <footer>
+    <p>Pedro Paulo, 2026<span>Brasília, DF</span></p>
+    <p><a href="https://www.linkedin.com/in/pedro-paulo-/">LinkedIn <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M3 13 13 3M5 3h8v8" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></a> <a href="https://github.com/PedroPaulo-exe">GitHub <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M3 13 13 3M5 3h8v8" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></a></p>
+  </footer>
   <script src="js/main.js"></script>
 </body>
 </html>
