@@ -6,7 +6,7 @@
 
 ## 🚀 Sobre mim
 
-Sou desenvolvedor back-end em Brasília e crio APIs em Java, com Spring Boot, e em C#, com ASP.NET Core. Estudo Ciência da Computação na **UDF**.
+Sou desenvolvedor full-stack em Brasília e crio APIs em Java, com Spring Boot, e em C#, com ASP.NET Core. Estudo Ciência da Computação na **UDF**.
 
 ## 📂 Projetos
 
