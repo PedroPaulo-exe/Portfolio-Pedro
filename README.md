@@ -1,6 +1,6 @@
 # Portfólio de Pedro Paulo
 
-[![Abrir o site do meu portfólio](img/og.png)](https://pedropaulo-exe.github.io/Portfolio-Pedro/)
+[![Abrir o site do meu portfólio](img/4291a660-b020-4f6f-b3cc-1993df8771c7.png)](https://pedropaulo-exe.github.io/Portfolio-Pedro/)
 
 ### 👉 [Acesse o site: pedropaulo-exe.github.io/Portfolio-Pedro](https://pedropaulo-exe.github.io/Portfolio-Pedro/)
 
